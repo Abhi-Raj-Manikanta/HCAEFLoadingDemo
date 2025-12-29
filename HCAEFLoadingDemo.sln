@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HCAEFLoadingDemo", "HCAEFLoadingDemo\HCAEFLoadingDemo.csproj", "{DC9F65D0-5A2A-416F-A362-F3C6EF808747}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC9F65D0-5A2A-416F-A362-F3C6EF808747}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC9F65D0-5A2A-416F-A362-F3C6EF808747}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC9F65D0-5A2A-416F-A362-F3C6EF808747}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC9F65D0-5A2A-416F-A362-F3C6EF808747}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A659A8F8-D9D1-4813-B6E9-4A4BA0A783C4}
+	EndGlobalSection
+EndGlobal
